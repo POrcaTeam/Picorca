@@ -9,10 +9,26 @@
 </p>
 
 <p align="center">
+  <strong><a href="https://github.com/POrcaTeam/Picorca/releases">Download</a></strong> ·
   <a href="https://picorca.com/">Website</a> ·
-  <a href="https://github.com/POrcaTeam/Picorca/releases">Download</a> ·
   <a href="https://github.com/POrcaTeam/Picorca/discussions">Community</a> ·
   <a href="https://picorca.com/feedback-form">Feedback</a>
+  <br />
+  <sub>
+    <a href="https://picorca.com/data-security/">Data Security</a> ·
+    <a href="https://picorca.com/terms-and-conditions/">Terms &amp; Conditions</a>
+  </sub>
+</p>
+
+<p align="center">
+  <sub>
+    <strong><a href="README.md" lang="en">English</a></strong> ·
+    <a href="locale/README.zh.md" lang="zh">简体中文</a> ·
+    <a href="locale/README.zh-TW.md" lang="zh-TW">繁體中文</a> ·
+    <a href="locale/README.fr.md" lang="fr">Français</a> ·
+    <a href="locale/README.ja.md" lang="ja">日本語</a> ·
+    <a href="locale/README.de.md" lang="de">Deutsch</a>
+  </sub>
 </p>
 
 ---
